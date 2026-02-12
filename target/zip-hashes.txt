@@ -1,0 +1,1 @@
+/home/bkrajak523/canonical-artifact-fingerprinter/src/main/java/resources/WebTechnologies (1).zip -> 9fb490e7bb7657eab2a49bfd8f453cd022be085fd9942fc2af5739661a535f31
